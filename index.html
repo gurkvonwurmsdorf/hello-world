@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <title>Hello World App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    /* nur für schönes zentriertes Layout – technisch nicht nötig */
+    html, body { height: 100%; margin: 0; }
+    body { display: grid; place-items: center; font: 600 32px/1.2 system-ui, sans-serif; }
+  </style>
+  <script>
+    // schreibt automatisch beim Laden „Hello World“ in die Seite
+    document.addEventListener('DOMContentLoaded', () => {
+      const out = document.getElementById('out');
+      out.textContent = 'Hello World';
+    });
+  </script>
+</head>
+<body>
+  <main id="out" aria-live="polite"></main>
+</body>
+</html>
